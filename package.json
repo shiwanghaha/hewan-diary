@@ -1,0 +1,18 @@
+{
+  "name":"hewan-diary", "productName":"河湾日记", "version":"0.1.0", "private":true, "type":"module",
+  "description":"在河湾街区工作、经营、认识邻居的离线生活模拟游戏",
+  "main":"dist/desktop/main.cjs",
+  "engines":{"node":">=22.14"},
+  "scripts":{
+    "build":"node scripts/build.mjs",
+    "check":"tsc --noEmit",
+    "start":"npm run build && electron dist/desktop/main.cjs",
+    "test":"node scripts/test.mjs",
+    "routes":"node scripts/check-routes.mjs",
+    "package:win":"npm run check && npm run build && node scripts/package-win.mjs",
+    "package:web":"npm run build && node scripts/package-web.mjs",
+    "package:mac":"npm run check && npm run build && node scripts/package-mac.mjs"
+  },
+  "dependencies":{"@babylonjs/core":"8.56.2"},
+  "devDependencies":{"@types/node":"22.19.1","electron":"41.10.7","esbuild":"0.25.12","typescript":"5.9.3"}
+}
