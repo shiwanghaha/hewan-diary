@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="400" viewBox="0 0 1400 400" role="img" aria-labelledby="title desc">
+  <title id="title">河湾日记 · Hewan Diary</title>
+  <desc id="desc">带着 300 元，在河湾过第一周。晨光洒上桥面，背着绿色背包的年轻人在摊位边等车。</desc>
+  <defs>
+    <linearGradient id="sky" x2=".08" y2="1">
+      <stop stop-color="#f5d9ac"/><stop offset=".52" stop-color="#ffedc7"/><stop offset="1" stop-color="#ffb676"/>
+    </linearGradient>
+    <linearGradient id="paper"><stop stop-color="#fff0c9"/><stop offset=".55" stop-color="#ffefce" stop-opacity="0"/></linearGradient>
+    <radialGradient id="dawn">
+      <stop stop-color="#ffffce"/><stop offset=".47" stop-color="#ffe28c" stop-opacity=".7"/><stop offset="1" stop-color="#ffaf65" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#ffc38d"/><stop offset=".47" stop-color="#d9bb96"/><stop offset="1" stop-color="#67a29c"/>
+    </linearGradient>
+    <linearGradient id="city">
+      <stop stop-color="#dd9d7d"/><stop offset=".5" stop-color="#c48f75"/><stop offset="1" stop-color="#658e8c"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".6" y2="1">
+      <stop stop-color="#714b43"/><stop offset=".48" stop-color="#345559"/><stop offset="1" stop-color="#13383f"/>
+    </linearGradient>
+    <pattern id="windows" width="9" height="10" patternUnits="userSpaceOnUse">
+      <path fill="#ffdf9e" opacity=".60" d="M1 0h5v4H1z"/>
+    </pattern>
+    <pattern id="fence" width="27" height="35" patternUnits="userSpaceOnUse">
+      <path d="M0 0v35" stroke="#386366" stroke-width="6"/>
+    </pattern>
+    <g id="building">
+      <path fill="currentColor" d="M0 0h37v-104H23v-8H5v8H0Z"/>
+      <path fill="#ffd49b" opacity=".6" d="M0 0v-104h9V0Z"/>
+      <path fill="url(#windows)" d="M12-97h22V0H12Z"/>
+    </g>
+    <g id="trees">
+      <path fill="currentColor" d="M-93 17q-6-15 11-18-4-17 15-17 0-16 17-14 4-18 25-10 13-21 36-6 17-11 26 8 22-7 22 10 17-4 18 14 20 2 16 20l13 13Z"/>
+      <path fill="#ffce7c" opacity=".24" d="M-82-1q-4-17 15-17 0-16 17-14 4-18 25-10 13-21 36-6-17-3-21 10-20-3-22 13-25-7-26 10-16-5-24 14"/>
+    </g>
+    <g id="wheel">
+      <circle r="18" fill="#0e3034"/><circle r="10.8" fill="#799b8d"/><circle r="7" fill="#2e4c4b"/><circle r="3.5" fill="#e2c58b"/>
+    </g>
+    <g id="gull"><path d="M-14 1Q-6-2 0 4 5-5 14-5Q5-2 0 8-5 2-14 1Z" fill="#815947"/></g>
+  </defs>
+
+  <!-- Morning haze over the far bank -->
+  <path fill="url(#sky)" d="M0 0h1400v400H0z"/>
+  <circle cx="889" cy="154" r="255" fill="url(#dawn)"/>
+  <circle cx="889" cy="154" r="69" fill="#fff9d4"/>
+  <g fill="#fff8dc" opacity=".72">
+    <path d="M456 100q98-8 115-12 19-16 49-12 26-31 59 0 40-6 55 10 36 1 72 7l-329 8Z"/>
+    <path d="M944 127q40-11 77-8 13-10 27-7 14-20 32-11 17-14 45 0 78 5 96 17Z"/>
+    <path d="M670 149q89-4 97-12 50-4 94 3Z"/>
+  </g>
+  <path fill="#f1a579" opacity=".53" d="m315 266 197-61 56 8 75-31 27 9 26-13 54 18 46-12 31 19 84-27 39 13 87-32 110 34 39-9 95 73Z"/>
+  <use xlink:href="#gull" transform="translate(729 111) rotate(-6) scale(.94)"/>
+  <use xlink:href="#gull" transform="translate(768 91) rotate(12) scale(.67)"/>
+  <use xlink:href="#gull" transform="translate(693 136) rotate(10) scale(.52)"/>
+  <g fill="url(#city)" opacity=".75">
+    <path d="M522 268v-41h28v-26h19v21h17v-39h33v36h32v-15h35v-40h18v-8h8v9h9v61h23v-29h40v32h27v-29h20v39h24v-19h34v20h52v-49h17v-22h8v21h11v-12h27v19h25v-28h23v18h13v-47h31v-9h17v76h32v-55h41v-34h57v74h30v-55h96v131Z"/>
+  </g>
+  <g color="#b88069">
+    <use xlink:href="#building" transform="translate(569 266) scale(.78 .64)"/>
+    <use xlink:href="#building" transform="translate(625 266) scale(1 .97)"/>
+    <use xlink:href="#building" transform="translate(697 266) scale(.88 .57)"/>
+    <use xlink:href="#building" transform="translate(733 266) scale(.82 .85)"/>
+    <use xlink:href="#building" transform="translate(987 266) scale(1.25 1.19)"/>
+  </g>
+  <g color="#517778">
+    <use xlink:href="#building" transform="translate(1037 266) scale(.9 .86)"/>
+    <use xlink:href="#building" transform="translate(1084 266) scale(1.32 1.53)"/>
+    <use xlink:href="#building" transform="translate(1143 266) scale(1.01 1.25)"/>
+    <use xlink:href="#building" transform="translate(1193 266) scale(1.4 1.78)"/>
+    <use xlink:href="#building" transform="translate(1264 266) scale(.93 1.46)"/>
+  </g>
+  <path d="M1092 96V78m108 4V54" stroke="#647e77" stroke-width="2"/>
+  <path fill="url(#water)" d="M0 264h1400v136H0z"/>
+  <path d="M570 268h54l-13 28-25-2Zm78 0h44l-6 19h-32Zm86 0h33l-12 31-12-5Zm265 0h80l-16 28-49 9Z" fill="#548f90" opacity=".45"/>
+  <path d="M790 270h195m-174 5h130m-129 7h167m-145 6h83m-101 5h144m-111 5h45m-16 7h71m-123 11h79" fill="none" stroke="#fff2b7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M456 280h183m40 8h52m-293 11h93m21-6h44m17 9h101m-178 12h55m-171 6h102m122-2h137" fill="none" stroke="#f8d099" stroke-width="3"/>
+  <g color="#7b856c">
+    <use xlink:href="#trees" transform="translate(509 258) scale(1.6 .75)"/>
+    <use xlink:href="#trees" transform="translate(649 255) scale(.71 .66)"/>
+    <use xlink:href="#trees" transform="translate(728 260) scale(.81 .5)"/>
+    <use xlink:href="#trees" transform="translate(1025 253) scale(1.3 .8)"/>
+  </g>
+
+  <!-- Long span of the bridge and its piers -->
+  <g fill="#a56548">
+    <path d="M626 237h452v7H626zM665 243h14l-3 25h-8Zm113 0h17l-4 25h-9Zm165 0h17l-4 25h-9Zm99 0h14l-3 25h-8Z"/>
+    <path d="M782 238v-67h5l3 67Zm165 0 3-67h5v67Z"/>
+  </g>
+  <g fill="none" stroke="#aa694b">
+    <path d="M636 233q88-6 148-60 83 95 169 0 38 48 129 59" stroke-width="2.6"/>
+    <path d="M706 219v19m20-28v28m21-39v39m20-53v53m33-49v49m17-37v37m18-27v27m17-20v20m17-18v18m18-20v20m17-26v26m16-36v36m16-48v48m34-48v48m17-35v35m20-24v24"/>
+  </g>
+  <path fill="url(#paper)" d="M0 0h1300v400H0z"/>
+  <path fill="#fff0cf" d="M0 0h222q60 21 222 41l-32 167 169 36 96 90H0Z" opacity=".48"/>
+
+  <!-- Lettering drawn on a 100-unit grid -->
+  <g transform="translate(79 61)">
+    <g fill="#bd5535">
+      <path d="M0 15h38v3H0Zm4-4a15 15 0 0 1 30 0Zm-1 10h30v2H3Zm6 6h17v2H9Z"/>
+    </g>
+    <text x="57" y="20" font-size="21" letter-spacing="6.4" font-weight="700" font-family="Avenir Next,Segoe UI,Arial,sans-serif" fill="#97543e">HEWAN DIARY</text>
+  </g>
+  <g transform="translate(72 118) scale(1.205)" fill="#143e3e">
+    <!-- 河 -->
+    <path d="M7 4q18 2 20 9 2 7-4 8-3 1-6-5L6 6Zm-4 24q17 2 20 8 1 8-5 8-3 0-6-6L2 30ZM2 65l9 1 19-42 2 1-13 45q-2 5 2 17 1 9-6 10-7 0-6-9l1-11q0-7-9-10ZM27 12h54l6-8 11 9-1 2H86v70q0 11-15 13-1-8-14-10v-2l16 1q3 0 3-3V15H29Z"/>
+    <path fill-rule="evenodd" d="m32 29 11 5h13l4-5 11 7-5 3v30l-10 3v-8H42v9l-10 3Zm10 8v24h14V37Z"/>
+    <!-- 湾 -->
+    <g transform="translate(107)">
+      <path d="M7 4q15 2 17 8 1 8-5 8-3 0-5-5L6 6ZM2 28q16 3 17 8 2 7-5 7-3 0-5-6l-8-8ZM0 66h9l16-43 2 1-10 46q-1 4 1 14 3 12-4 13-7 0-6-8l1-13q0-7-9-8Zm49-64q18 2 17 10l-2 3h16l6-7 11 8-2 2H72v21q0 7-11 9-1-6-8-7v-2h8q2 0 2-2V18h-9q0 24-24 31l-1-2q16-10 16-29H26l-1-3h31l-8-11Zm-17 19 11 5-5 2-16 16-2-1Zm42 2q22 6 22 14-1 8-7 5l-5-8-11-9Z"/>
+      <path d="M30 51h45l4-5 10 7-4 3v11l-10 3v-5H44l-2 9h38l5-5 10 7-4 3q-1 19-19 19-1-7-15-8v-2l16 1q7 1 8-12H41l-2 5-10 1 6-26 10 5h30v-8H31Z"/>
+    </g>
+    <!-- 日 -->
+    <path transform="translate(214)" fill-rule="evenodd" d="m15 6 13 6h43l6-7 12 9-5 4v73l-11 4v-9H26v7l-11 4Zm11 9v31h47V15Zm0 34v34h47V49Z"/>
+    <!-- 记 -->
+    <path transform="translate(315)" d="M12 4q25 6 24 16-1 6-7 4-3-1-5-5Q20 12 11 6ZM1 35h15l6-6 12 8-6 4v35l16-12 2 1-23 29-8-10 3-4V38H3Zm34-24h40l5-6 12 8-5 4v33l-11 3v-7H52v32q0 5 6 5h21q6 0 7-6l6-17h2v18q0 4 5 6 0 10-20 10H54q-13 0-13-13V38l12 5h23V14H36Z"/>
+  </g>
+  <text x="80" y="291" fill="#365750" font-size="29" letter-spacing="2" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-weight="600">带着 300 元，在河湾过第一周。</text>
+
+  <!-- Promenade -->
+  <path d="M0 358 1400 308v92H0Z" fill="#e7ac73"/>
+  <path d="m0 381 1400-53v72H0Z" fill="#a7684b"/>
+  <path d="m0 389 1400-50v61H0Z" fill="#567671"/>
+  <path d="m0 398 1400-50v52H0Z" fill="#35585b"/>
+  <path fill="#f0be7d" d="m825 397 233-9-54 8-139 4h-78Zm360-14 215-9v6l-246 10Z"/>
+  <path d="M453 337v-31l552-9v31Z" fill="url(#fence)"/>
+  <path d="m449 306 549-9m-552 38 551-12" fill="none" stroke="#386366" stroke-width="4"/>
+  <g color="#65947e">
+    <use xlink:href="#trees" transform="translate(405 343) scale(1.23 .68)"/>
+    <use xlink:href="#trees" transform="translate(89 344) scale(2.22 .5)"/>
+  </g>
+  <path fill="#265b53" d="M0 330q36-9 64 14 27-18 59 3 21-13 44 0 44-29 80 1 36-28 81-7 45-3 67 19l282-11L0 400Z"/>
+  <path fill="#153f3e" d="M0 363q21-17 59-2 37-21 76-4 53-17 91 16l364-16L0 401Z"/>
+
+  <!-- A green city bus -->
+  <path fill="#243f3d" opacity=".68" d="m945 348 313-18 131 20-347 23Z"/>
+  <g transform="translate(1004 214)">
+    <path fill="#15534e" d="M7 6q4-5 15-5h269q13 0 13 13v115H0V49Z"/>
+    <path fill="#ffd9a1" d="M7 6q4-5 15-5h269q13 0 13 13H6Z"/>
+    <path fill="#2b7161" d="M73 14h231v107H73Z"/>
+    <path fill="#f6d5a0" d="M0 80h304v10H0Z"/>
+    <path fill="url(#glass)" d="M10 16H66V76H2Zm68 0h32v99H78Zm38 0h30v59h-30Zm35 0h30v59h-30Zm36 0h29v99h-29Zm35 0h31v59h-31Zm36 0h39v59h-39Z"/>
+    <path d="M94 18v96m108-96v96m-90-78h71m35 0h81" stroke="#183e3f" stroke-width="3"/>
+    <path fill="#ffbb80" opacity=".34" d="M10 18h30L7 66H4Zm105 0h27l-26 47Zm36 52 25-52h5v12l-20 40Zm71-5 26-47h5v7l-24 46h-7Z"/>
+    <path fill="#132f35" d="M14 18h48v12H12Z"/>
+    <text x="37" y="28" text-anchor="middle" fill="#ffd17c" font-family="monospace" font-size="12" font-weight="700">37</text>
+    <path d="M0 121h304M74 12v111M2 80h64" stroke="#0e403f" stroke-width="4"/>
+    <path fill="#ffc67b" d="M4 102h16v7H4Zm42 0h16v7H46Z"/>
+    <path fill="#fff9be" d="M5 103h10v4H5Zm46 0h10v4H51Z"/>
+    <path d="M11 42H-7v16m70-16h10v13" fill="none" stroke="#15413c" stroke-width="4"/>
+    <path d="M29 111h10v5H29Z" fill="#d5af69"/>
+    <use xlink:href="#wheel" x="47" y="127"/><use xlink:href="#wheel" x="141" y="127"/><use xlink:href="#wheel" x="263" y="127"/>
+  </g>
+
+  <!-- Vendor and the young arrival -->
+  <g transform="translate(740 233)">
+    <path fill="#824b38" opacity=".65" d="m12 112 93-2 75 10-114 2Z"/>
+    <path fill="#764132" d="M16 14h5v68h-5Zm92 0h5v68h-5Z"/>
+    <path fill="#e8ac6e" d="M17 67h95v36H17Z"/>
+    <path fill="#994a39" d="M22 70h84v28H22Z"/>
+    <path fill="#ffdf9e" d="M11 62h107v7H11Z"/>
+    <path fill="#e9aa69" d="M31 46h11v16H31Zm17 3h9v13h-9Z"/>
+    <path fill="#41695b" d="M82 35h17v27H82Z"/>
+    <path fill="#243f3d" d="M80 33h21v5H80Z"/>
+    <path d="M33 55q-6-6-2-11t-1-8m17 13q-5-5-1-9t-1-8" fill="none" stroke="#fff3c1" stroke-width="2.5"/>
+    <circle cx="33" cy="106" r="8" fill="#153f3e"/><circle cx="95" cy="106" r="8" fill="#153f3e"/>
+    <path fill="#ffe1a4" d="M17 0h96l16 23H0Z"/>
+    <path fill="#cc4931" d="M17 0h14l-12 23H0Zm28 0h14l-3 23H37Zm28 0h14l6 23H74Zm28 0h12l16 23h-18Z"/>
+    <path fill="#ffcf8c" d="M19 22h18v6q-9 11-18 0Zm37 0h18v6q-9 11-18 0Zm37 0h18v6q-9 11-18 0Z"/>
+    <path fill="#ab392c" d="M0 22h19v6q-9 11-19 0Zm37 0h19v6q-9 11-19 0Zm37 0h19v6q-9 11-19 0Zm37 0h18v6q-9 11-18 0Z"/>
+    <text x="64" y="90" fill="#ffe5ad" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="4" font-family="Songti SC,SimSun,serif">鲜饮</text>
+  </g>
+  <g transform="translate(927 257)">
+    <path fill="#88543d" opacity=".6" d="M-20 93h29l84 8H44Z"/>
+    <path fill="#1a3939" d="M-15 51h27L10 88l-7 2-5-28-10 27h-7Z"/>
+    <path fill="#172e34" d="m-19 87 9 1v5h-15Zm22 0h8l5 6H3Z"/>
+    <path d="M-16 24q13-8 24-4 8 3 8 13l3 22-6 2-6-16 4 15-27 1 1-12-5 10-5-4Z" fill="#ef9724"/>
+    <path fill="#ffbe38" d="m-17 24-7 27 4 4 9-24 9-10Z"/>
+    <path fill="#c5794b" d="M-12 12h19v10l-10 4-8-5Z"/>
+    <path fill="#2b3032" d="M-11 16q-5-4-1-11t12-5q12-1 11 7L8 18-3 19Z"/>
+    <rect x="-14" y="26" width="23" height="29" rx="7" fill="#204e4a"/>
+    <path fill="#337468" d="M-11 38Q0 35 6 38v12h-17Z"/>
+    <path d="M-8 31h6v3h-6Z" fill="#ecb154"/>
+  </g>
+  <path d="M966 338V194h38" fill="none" stroke="#164541" stroke-width="5"/>
+  <rect x="960" y="202" width="45" height="42" fill="#245852" rx="3"/>
+  <rect x="965" y="207" width="35" height="30" fill="#ffe8b5" rx="1"/>
+  <text x="982" y="229" fill="#245852" font-family="Avenir Next,Arial,sans-serif" font-weight="bold" font-size="21" text-anchor="middle">37</text>
+
+  <!-- Framing plane tree -->
+  <path fill="#203f35" d="M1310 346q21-45 17-161l-20-37-89-45-40-37 54 31 65 23-58-93 18-11 67 90 14-61 62-44v22l-42 61-6 62 48-43v26l-47 67 30 145Z"/>
+  <path fill="#86613f" d="M1333 180q11 61-11 152l15-12 5-121-10-62-32-28Z"/>
+  <g transform="translate(1400 0) rotate(180)">
+    <g color="#8b9555">
+      <use xlink:href="#trees" transform="translate(283 -8) scale(1.7 1.55)"/>
+      <use xlink:href="#trees" transform="translate(164 -78) scale(1.2 .9)"/>
+      <use xlink:href="#trees" transform="translate(32 -106) scale(1.1 1.45)"/>
+    </g>
+    <g color="#3c7051">
+      <use xlink:href="#trees" transform="translate(262 2) scale(1.63 .97)"/>
+      <use xlink:href="#trees" transform="translate(167 -54) scale(1.06 .92)"/>
+      <use xlink:href="#trees" transform="translate(52 -68) scale(1.22 1.32)"/>
+    </g>
+    <g color="#1a4c40">
+      <use xlink:href="#trees" transform="translate(170 0) scale(1.85 1.25)"/>
+      <use xlink:href="#trees" transform="translate(45 -16) scale(1.43 1.95)"/>
+    </g>
+  </g>
+  <g color="#193f39">
+    <use xlink:href="#trees" transform="translate(1368 366) scale(.88 .83)"/>
+    <use xlink:href="#trees" transform="translate(1294 394) scale(1.25 .85)"/>
+  </g>
+</svg>
