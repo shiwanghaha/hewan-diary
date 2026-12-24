@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; connect-src 'none'; object-src 'none'">
+ <title>河湾日记</title>
+ <link rel="icon" href="data:,">
+ <link rel="stylesheet" href="river.css">
+</head>
+<body style="margin:0;background:#102527">
+ <canvas id="world" tabindex="0" aria-label="河湾街区"></canvas>
+ <main id="hud"></main>
+ <div id="layer"></div>
+ <div id="loading"><div class="loadingTitle">河湾日记</div><small>正在走进河湾街区…</small></div>
+ <script src="./river.js"></script>
+</body>
+</html>
